@@ -4,7 +4,7 @@ Windows 10 is a different beast from all Windows versions of the past. There is 
 
 === Classic Shell ===
 
-For users who are not used to new start menu interface, [Classic Shell](http://www.classicshell.net/) is a nice fix (it's more helpful on Windows 8, however.
+For users who are not used to new start menu interface, [Classic Shell](http://www.classicshell.net/) is a nice fix (it is more helpful on Windows 8).
 
 === Uninstalling built-in applications suite ===
 
