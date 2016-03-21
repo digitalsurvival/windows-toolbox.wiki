@@ -1,12 +1,12 @@
 Windows 10 is a different beast from all Windows versions of the past. There is a lot more that must be done to improve performance and mitigate spying.
 
-== Applications ==
+## Applications
 
-=== Classic Shell ===
+### Classic Shell
 
 For users who are not used to new start menu interface, [Classic Shell](http://www.classicshell.net/) is a nice fix (it is more helpful on Windows 8).
 
-=== Uninstalling built-in applications suite ===
+### Uninstalling built-in applications suite
 
 Win 10 comes with many applications preinstalled. Not only do these applications take up unnecessary space on the hard drive, a couple of them are heavily resource intensive (Cortana and Windows defender).
 
